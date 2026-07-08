@@ -19,8 +19,8 @@ const userSchema = new mongoose.Schema({
   },
   status: {
     type: String,
-    default: "active",
-    enum: ["Active", "InActive"],
+    default: "Active",
+    enum: ["Active", "Inactive"],
   },
 
   createdAt: {
